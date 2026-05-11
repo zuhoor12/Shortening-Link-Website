@@ -1,0 +1,726 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+ /* !  Navigations Start Code  */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+    
+}
+.navbar .nav-left{
+    display: inherit;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem;
+}
+.navbar .nav-left img{
+    width: 95px;
+    margin-right: 1.7rem;
+}
+.navbar .nav-left .nav-items a{
+    margin-left: 1rem;
+    color:hsl(257, 27%, 60%);
+    font-size: 18px;
+}
+.navbar .nav-left .nav-items a:hover{
+    color: #000;
+}
+.nav-right{
+    margin-left: 17rem;
+}
+
+.nav-right .btn{
+    padding: 10px 1.2rem;
+    border-radius: 30px;
+    background-color: hsl(0, 0%, 100%);
+    color:hsl(0, 0%, 60%);
+    border: transparent;
+   
+
+}
+
+.nav-right .active{
+    background-color:  hsl(180, 66%, 49%);
+    color: #fff;
+    transition: all 0.2s;
+}
+
+.nav-right .active:hover{
+    background-color: hsl(180, 66%, 75%);
+    cursor: pointer;
+}
+
+
+/* !  Navigations End Code  */
+
+/*  ! Information Seaction Start Code */
+.Container .Infromations{
+    height: 80vh;
+}
+.Infromations .top{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 6rem;
+}
+.Infromations .top img{
+    width: 600px;
+    transition: all 2s;
+}
+.Infromations .top img:hover{
+    opacity: 0.7;
+}
+
+.top .text-info{
+    padding-bottom: 1rem;
+    max-width: 30%;
+    display: flex;
+    flex-direction: column;
+}
+
+.top .text-info span{
+    font-size: 3rem;
+    font-weight: 600;
+
+}
+
+.top .text-info p{
+    font-size: 15px;
+    color: hsl(0, 0%, 60%);
+    max-width: 110%;
+    margin-top: 1rem;
+}
+.top .text-info .btn{
+    max-width: 50%;
+    padding: 10px 1.2rem;
+    margin-top: 2rem;
+    border-radius: 30px;
+    background-color: hsl(180, 66%, 49%);
+    color: #fff;
+    border: transparent;
+    transition: all 0.2s;
+
+}
+.top .text-info .btn:hover{
+    background-color: hsl(180, 66%, 75%);
+    cursor: pointer;   
+}
+
+.shorten-box{
+    width: 100%;
+    height: 90px;
+    position: absolute;
+    top: 97%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    
+}
+.shorten-box-in{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 70%;
+    border: transparent;
+    background:hsl(260, 8%, 14%);
+    border-radius: 15px;   
+}
+
+.shorten-box .shorten-box-in input{
+    width: 70%;
+    padding: 0.8rem;
+    margin-right: 1rem;
+    border-radius: 5px;
+    border: transparent;
+}
+.shorten-box .shorten-box-in input:focus{
+    /* color: hsl(180, 66%, 49%); */
+    /* background-color: aqua; */
+    outline: transparent;
+    color: hsl(180, 66%, 49%);
+}
+.shorten-box .shorten-box-in .btn{
+    padding: 0.8rem;
+    border: transparent;
+    border-radius: 5px;
+    background-color: hsl(180, 66%, 49%);
+    color: #fff;
+    transition: all 0.2s;
+}
+.shorten-box .shorten-box-in .btn:hover{
+    background-color: hsl(180, 66%, 75%);
+    cursor: pointer;     
+}
+/*  ! Information Seaction End Code */
+/* ! Statistics Seaction Start Code */
+.Statistics{
+    background-color: hsl(0, 0%, 94%);
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.Statistics .top{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.Statistics .top h1{
+    font-size: 40px;
+}
+.Statistics .top p{
+    width: 70%;
+    text-align: center;
+    color: hsl(0, 0%, 40%);
+    font-size: 15px;
+}
+.Statistics .button{
+    display: flex;
+    max-width:85%;
+    margin-top: 4rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.Statistics-box{
+    border-radius: 5px;
+    margin: 0.5rem;
+    padding: 3.5rem 20px;
+    height: 15rem;
+    background-color: #fff;
+    transition: all 1s;
+}
+
+.Statistics-box:hover
+{
+    box-shadow: 0 0 1rem #000;
+}
+.Statistics .button .Statistics-box img{
+    transform: translate(0.2rem, -5.4rem);
+    outline: 1px solid #fff;
+    /* width: 45px; */
+    background-color: #000;
+    padding: 1rem;
+    border-radius: 50%;
+}
+.Statistics .button .Statistics-box h2{
+    transform: translateY(-3rem);
+}
+.Statistics .button .Statistics-box p{
+    color:hsl(0, 0%, 60%);
+    transform: translateY(-2rem);
+    
+}
+.Detailed-Records{
+    transform: translateY(50px);
+}
+.Fully-Customizable{
+    transform: translateY(100px);
+}
+.Statistics span.X{
+    width: 100px;
+    height: 5px;
+    background-color: aqua;
+    transform: translateY(40px);
+}
+/* ! Statistics Seaction End Code */
+.Boost-link-layout{
+    width: 100%;
+    height: 12rem;
+    background-color: rgb(59, 56, 56);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Boost-link-layout .boost-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.Boost-link-layout .boost-content h1{
+    color: #fff;
+    font-size: 1.7rem;
+}
+.Boost-link-layout .boost-content .btn{
+    padding: 1rem 4rem;
+    margin-top: 1rem;
+    border-radius: 10px;
+    border: transparent;
+    background-color: hsl(180, 66%, 49%);
+    color: #fff;
+    transition: all 0.2s;
+}
+.Boost-link-layout .boost-content .btn:hover{
+    background-color: hsl(180, 66%, 75%);
+    cursor: pointer; 
+}
+/* !Footern Start CSS Code */
+footer.footer-container{
+    height: 18rem;
+    width: 100%;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+footer.footer-container .footer-content{
+    display: flex;
+    margin-right: 13rem;
+
+}
+footer.footer-container .footer-content .F1{
+    margin-left: 7rem;
+}
+footer.footer-container h1{
+    color: #fff;
+    font-size:3rem;
+    transform: translateY(-4.5rem);
+}
+footer.footer-container .footer-content .F1 span{
+    color: #fff;
+    font-size: 25px;
+}
+footer.footer-container .footer-content .F1 ul{
+    list-style-type: none;
+    margin-top: 2rem;
+}
+footer.footer-container .footer-content .F1 ul li{
+    margin-top: 0.5rem;
+}
+footer.footer-container .footer-content .F1 ul li a{
+    color: hsl(0, 0%, 50%);
+}
+footer.footer-container .footer-content .F1 ul li a:hover{
+    color: hsl(180, 66%, 49%);
+}
+/* !Footern End CSS Code */
+/* ! Social Media Start Code */
+.social-media-content{
+    margin-left: 4rem;
+    display: flex;
+    
+    align-items: center;
+    justify-content: center;
+}
+.social-media-content img{
+    margin-left: 1rem;
+    border-radius: 50%;
+    transition: all 0.4s;
+    
+}
+.social-media-content img:hover{
+    transform: scale(1.3);
+}
+/* ! Social Media Start Code */
+
+/* ! Responsive Design Start Code */
+
+/* Tablet Devices (768px - 1024px) */
+@media (max-width: 1024px) {
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 1rem;
+    }
+    
+    .nav-right {
+        margin-left: 0;
+    }
+    
+    .Infromations .top {
+        flex-direction: column;
+        margin-top: 2rem;
+    }
+    
+    .Infromations .top img {
+        width: 400px;
+        margin-top: 2rem;
+    }
+    
+    .top .text-info {
+        max-width: 100%;
+        align-items: center;
+    }
+    
+    .top .text-info span {
+        font-size: 2.5rem;
+        text-align: center;
+    }
+    
+    .top .text-info p {
+        text-align: center;
+        max-width: 100%;
+    }
+    
+    .top .text-info .btn {
+        max-width: 100%;
+    }
+    
+    .shorten-box {
+        top: 85%;
+    }
+    
+    .shorten-box-in {
+        width: 85%;
+        flex-direction: column;
+    }
+    
+    .shorten-box .shorten-box-in input {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 1rem;
+    }
+    
+    .shorten-box .shorten-box-in .btn {
+        width: 100%;
+    }
+    
+    .Statistics {
+        height: auto;
+        padding: 3rem 1rem;
+    }
+    
+    .Statistics .button {
+        flex-direction: column;
+        max-width: 100%;
+    }
+    
+    .Statistics-box {
+        width: 100%;
+        margin: 1rem 0;
+    }
+    
+    .Detailed-Records {
+        transform: translateY(0);
+    }
+    
+    .Fully-Customizable {
+        transform: translateY(0);
+    }
+    
+    .Statistics span.X {
+        display: none;
+    }
+    
+    footer.footer-container {
+        flex-direction: column;
+        height: auto;
+        padding: 2rem 1rem;
+    }
+    
+    footer.footer-container h1 {
+        transform: translateY(0);
+        margin-bottom: 2rem;
+        font-size: 2rem;
+    }
+    
+    footer.footer-container .footer-content {
+        flex-direction: column;
+        margin-right: 0;
+        width: 100%;
+    }
+    
+    footer.footer-container .footer-content .F1 {
+        margin-left: 0;
+        margin-bottom: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    * {
+        padding: 0;
+        margin: 0;
+    }
+    
+    .navbar {
+        
+        flex-direction: column;
+        padding: 1rem;
+        justify-content: center;
+    }
+    
+    .navbar .nav-left {
+        flex-direction: column;
+        margin-bottom: 1rem;
+        justify-content: center;
+    }
+    
+    .navbar .nav-left img {
+        width: 70px;
+        margin-right: 0;
+        margin-bottom: 1rem;
+    }
+    
+    .navbar .nav-left .nav-items {
+        display: flex;
+        flex-direction: row;
+        gap: 1rem;
+        width: 100%;
+    }
+    
+    .navbar .nav-left .nav-items a {
+        margin-left: 0;
+        text-align: center;
+        font-size: 16px;
+    }
+    
+    .nav-right {
+        display: flex;
+        gap: 1rem;
+        margin-left: 0;
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .nav-right .btn {
+        flex: 1;
+        padding: 8px 1rem;
+        font-size: 14px;
+    }
+    
+    .Container .Infromations {
+        height: auto;
+        padding-bottom: 8rem;
+    }
+    
+    .Infromations .top {
+        flex-direction: column;
+        margin-top: 2rem;
+        align-items: center;
+    }
+    
+    .Infromations .top img {
+        width: 100%;
+        max-width: 300px;
+        margin-top: 2rem;
+    }
+    
+    .top .text-info {
+        max-width: 100%;
+        padding: 1rem;
+        align-items: center;
+    }
+    
+    .top .text-info span {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+    
+    .top .text-info p {
+        font-size: 14px;
+        text-align: center;
+        max-width: 100%;
+    }
+    
+    .top .text-info .btn {
+        max-width: 70%;
+        padding: 10px 1.5rem;
+        font-size: 14px;
+    }
+    
+    .shorten-box {
+        position: relative;
+        width: 100%;
+        top: auto;
+        padding: 1rem;
+        height: auto;
+    }
+    
+    .shorten-box-in {
+        width: 100%;
+        flex-direction: column;
+        padding: 1.5rem;
+        background: hsl(260, 8%, 14%);
+        border-radius: 10px;
+    }
+    
+    .shorten-box .shorten-box-in input {
+        width: 100%;
+        padding: 0.8rem;
+        margin-right: 0;
+        margin-bottom: 1rem;
+        border-radius: 5px;
+        font-size: 14px;
+    }
+    
+    .shorten-box .shorten-box-in .btn {
+        width: 100%;
+        padding: 0.8rem;
+        font-size: 14px;
+    }
+    
+    .Statistics {
+        height: auto;
+        padding: 2rem 1rem;
+        background-color: hsl(0, 0%, 94%);
+    }
+    
+    .Statistics .top {
+        margin-bottom: 2rem;
+    }
+    
+    .Statistics .top h1 {
+        font-size: 28px;
+        text-align: center;
+    }
+    
+    .Statistics .top p {
+        width: 100%;
+        font-size: 14px;
+    }
+    
+    .Statistics .button {
+        flex-direction: column;
+        max-width: 100%;
+        margin-top: 2rem;
+    }
+    
+    .Statistics-box {
+        width: 100%;
+        padding: 2rem 1.5rem;
+        height: auto;
+        margin: 1rem 0;
+    }
+    
+    .Statistics .button .Statistics-box img {
+        transform: translate(0, -3rem);
+        padding: 0.8rem;
+    }
+    
+    .Statistics .button .Statistics-box h2 {
+        transform: translateY(-1.5rem);
+        font-size: 18px;
+    }
+    
+    .Statistics .button .Statistics-box p {
+        transform: translateY(-1rem);
+        font-size: 13px;
+    }
+    
+    .Detailed-Records {
+        transform: translateY(0);
+    }
+    
+    .Fully-Customizable {
+        transform: translateY(0);
+    }
+    
+    .Statistics span.X {
+        display: none;
+    }
+    
+    .Boost-link-layout {
+        height: auto;
+        padding: 2rem 1rem;
+    }
+    
+    .Boost-link-layout .boost-content h1 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+    
+    .Boost-link-layout .boost-content .btn {
+        padding: 0.8rem 2rem;
+        font-size: 14px;
+    }
+    
+    footer.footer-container {
+        flex-direction: column;
+        height: auto;
+        padding: 2rem 1rem;
+    }
+    
+    footer.footer-container h1 {
+        transform: translateY(0);
+        font-size: 1.5rem;
+        margin-bottom: 2rem;
+    }
+    
+    footer.footer-container .footer-content {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        margin-right: 0;
+        width: 100%;
+    }
+    
+    footer.footer-container .footer-content .F1 {
+        display: grid;
+        margin-left: 0;
+        margin-bottom: 1.5rem;
+    }
+    
+    footer.footer-container .footer-content .F1 span {
+        font-size: 18px;
+    }
+    
+    footer.footer-container .footer-content .F1 ul {
+        margin-top: 1rem;
+    }
+    
+    footer.footer-container .footer-content .F1 ul li {
+        margin-top: 0.5rem;
+    }
+    
+    .social-media-content {
+        margin-left: 0;
+        margin-top: 2rem;
+        width: 100%;
+    }
+    
+    .social-media-content img {
+        margin: 0 0.5rem;
+    }
+}
+@media (max-width: 480px) {
+    .navbar .nav-left img {
+        width: 60px;
+    }
+    
+    .top .text-info span {
+        font-size: 1.5rem;
+    }
+    
+    .top .text-info p {
+        font-size: 13px;
+    }
+    
+    .Statistics .top h1 {
+        font-size: 24px;
+    }
+    
+    .Statistics-box {
+        padding: 1.5rem 1rem;
+    }
+    
+    .Statistics .button .Statistics-box h2 {
+        font-size: 16px;
+    }
+    
+    .Statistics .button .Statistics-box p {
+        font-size: 12px;
+    }
+    
+    .Boost-link-layout .boost-content h1 {
+        font-size: 1.2rem;
+    }
+
+    
+    footer.footer-container h1 {
+        font-size: 1.2rem;
+    }
+}
